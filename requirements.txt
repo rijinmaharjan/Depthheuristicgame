@@ -1,0 +1,16 @@
+# Connect Four — Adversarial Search (game2.ipynb)
+# Python >= 3.9
+#
+# Setup:
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#   jupyter lab game2.ipynb        # or: jupyter notebook game2.ipynb
+#
+# The interactive boards use `%matplotlib widget`, which needs ipympl.
+
+numpy>=1.24
+matplotlib>=3.7
+ipympl>=0.9
+ipykernel>=6.0
+jupyterlab>=4.0
+nbconvert>=7.0

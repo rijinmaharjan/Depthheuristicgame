@@ -1,0 +1,46 @@
+==============================================================================
+Heuristic sanity checks (depth 4, alpha-beta)
+==============================================================================
+Takes an immediate win                        AI plays 3  PASS
+Blocks opponent 3-in-a-row                    AI plays 3  PASS
+Prefers center on an open board               AI plays 3  PASS
+Defuses a double-threat trap (_XX__ bottom)   AI plays 3  PASS
+
+==============================================================================
+Q1. Efficiency Gap — depth 5, with vs. without alpha-beta
+==============================================================================
+Position            Mode         Move    Score       Nodes   Time (s)
+Opening (1 move)    Minimax         3        1      19,608     1.9824
+Opening (1 move)    Alpha-Beta      3        1         771     0.0675
+                    -> node reduction 96.1%, speed-up 29.4x, same move & score: YES
+
+Early game          Minimax         2       20      19,186     1.9610
+Early game          Alpha-Beta      2       20       1,841     0.1610
+                    -> node reduction 90.4%, speed-up 12.2x, same move & score: YES
+
+Midgame             Minimax         3      105      19,098     1.9685
+Midgame             Alpha-Beta      3      105         847     0.0731
+                    -> node reduction 95.6%, speed-up 26.9x, same move & score: YES
+
+==============================================================================
+Q2. Alpha-Beta agent at increasing depth
+==============================================================================
+Position             Depth  Move       Nodes   Time (s)
+Opening (1 move)         4     2         414     0.0347
+Opening (1 move)         5     3         771     0.0668
+Opening (1 move)         6     2       5,510     0.4516
+Opening (1 move)         7     2       7,769     0.6108
+Opening (1 move)         8     3      33,387     2.8732
+
+Early game               4     3         250     0.0203
+Early game               5     2       1,841     0.1619
+Early game               6     3       3,455     0.2854
+Early game               7     3      13,895     1.2544
+Early game               8     3      51,174     4.2876
+
+Midgame                  4     3         232     0.0181
+Midgame                  5     3         847     0.0730
+Midgame                  6     3       2,097     0.1595
+Midgame                  7     3       6,921     0.6144
+Midgame                  8     3      18,175     1.2907
+
